@@ -1,0 +1,32 @@
+{
+  "name": "@finalapproval/mcp-server",
+  "version": "0.1.0",
+  "description": "Standalone MCP server for FinalApproval — gate AI agent actions behind a human approval.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/finalapproval/final-approval-mcp.git"
+  },
+  "homepage": "https://www.finalapproval.ai",
+  "type": "module",
+  "bin": {
+    "finalapproval-mcp": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  }
+}
